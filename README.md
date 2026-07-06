@@ -1,4 +1,5 @@
 # Building Footprint Extraction Pipeline
+<img width="1385" height="928" alt="image" src="https://github.com/user-attachments/assets/b015aa6e-665c-4fb6-af37-4a1ace11cf21" />
 
 A step-by-step pipeline that extracts building footprints from aerial imagery
 using a deep learning model, cleans and regularizes them, compares the result
